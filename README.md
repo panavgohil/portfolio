@@ -127,7 +127,6 @@ Email:
 ---
 
 *"Designing Systems That Sense, Think and Act."*
-
 ## Run locally
 
 From PowerShell in the project root, run these as separate commands:
