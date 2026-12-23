@@ -127,13 +127,3 @@ Email:
 ---
 
 *"Designing Systems That Sense, Think and Act."*
-## Run locally
-
-From PowerShell in the project root, run these as separate commands:
-
-```powershell
-npm.cmd install
-npm.cmd run dev
-```
-
-Using `npm.cmd` avoids PowerShell's execution-policy block on `npm.ps1`. In Command Prompt, `npm install` and `npm run dev` work as usual.
